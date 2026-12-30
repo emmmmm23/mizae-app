@@ -8,7 +8,7 @@ Needs Android 9 or newer. It does not run on iPhone.
 
 1. Open the link on your phone and download the file.
 2. Open it. If Android asks, allow installs from your browser. Android may also warn that the app isn't from the Play Store.
-3. To update later, download the newest version and install it over the old one. Your journal stays. If you wrote in 0.8.0 or older without an account, save a backup in Settings first. After updating, create an account on that phone to open your pages.
+3. To update later, download the newest version and install it over the old one. Your journal stays. If you wrote in 0.8.0 or older without an account, sign in after updating and tap **Add them** if Mizae asks about your earlier pages. Don't uninstall the old version first.
 
 Your journal is stored encrypted on your phone. Save a backup in Settings before you uninstall Mizae or change phones.
 
