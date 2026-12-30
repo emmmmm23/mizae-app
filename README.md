@@ -1,6 +1,6 @@
 # Mizae
 
-A journal and daily tracker for Android that feels like a paper notebook. Write, draw, add stickers, color in your habits and log your mood. It has no ads. Create a free account with your email, then keep writing offline. You can also back up online or share a notebook that you and your friends decorate together.
+A journal and daily tracker for Android that feels like a paper notebook. Write, draw, add stickers, fill in your own trackers and log your mood. It has no ads. Create a free account with your email, then keep writing offline. You can also back up online or share a notebook that you and your friends decorate together.
 
 ## [Download Mizae for Android](https://github.com/emmmmm23/mizae-app/releases/latest/download/Mizae.apk)
 
