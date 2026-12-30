@@ -1,6 +1,6 @@
 # Mizae
 
-A journal and daily tracker for Android that feels like a paper notebook. Write, draw, add stickers, color in your habits and log your mood. It has no ads. Create a free account with just a username and password, then keep writing offline. You can also back up online or share a notebook that you and your friends decorate together.
+A journal and daily tracker for Android that feels like a paper notebook. Write, draw, add stickers, color in your habits and log your mood. It has no ads. Create a free account with your email, then keep writing offline. You can also back up online or share a notebook that you and your friends decorate together.
 
 ## [Download Mizae for Android](https://github.com/emmmmm23/mizae-app/releases/latest/download/Mizae.apk)
 
@@ -18,6 +18,7 @@ Your journal is stored encrypted on your phone. Save a backup in Settings before
 - Nothing from your journal is uploaded until you turn on cloud backup or add a page to a shared notebook.
 - Cloud backups are encrypted with a separate password that only you know.
 - Pages you share can be read and edited by everyone in that notebook, and they are not end-to-end encrypted.
-- There is no password reset. Save your password somewhere safe.
+- Your email is used to sign in and to send you codes for signing up or resetting your password.
+- Accounts made before 0.12 with only a username still work, but can't reset a forgotten password. Keep that password safe.
 
 Open-source notices are in [LICENSES.md](LICENSES.md).
