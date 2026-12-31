@@ -1,6 +1,6 @@
 # Mizae
 
-A journal and daily tracker for Android that feels like a paper notebook. Write, draw, add stickers, fill in your own trackers and log your mood. It has no ads. Create a free account with your email, then keep writing offline. Your journal saves to your account by itself, and you can share a notebook that you and your friends decorate together.
+A journal and daily tracker for Android that feels like a paper notebook. Write, draw, add stickers, fill in your own trackers, stick notes and log your mood. Look after a bunny in its own 3D house, too. It has no ads. Create a free account with your email, then keep writing offline. Your journal saves to your account by itself, and you can share a notebook that you and your friends decorate together.
 
 ## [Download Mizae for Android](https://github.com/emmmmm23/mizae-app/releases/latest/download/Mizae.apk)
 
@@ -19,6 +19,7 @@ Your journal is stored encrypted on your phone. Before you uninstall Mizae or ch
 - Only your account can open your saved journal, but it is not end-to-end encrypted. Whoever runs Mizae's server could read it.
 - You can turn off Cloud save in Settings. New changes then stay on your phone only, and are lost if you uninstall Mizae or lose the phone. What was already saved stays in your account.
 - Pages you share can be read and edited by everyone in that notebook, and they are not end-to-end encrypted.
+- **Weather in the bunny house** is optional. If you tap **Use my weather** and allow location, Mizae sends your rough location, to about 11 km, to the weather service [Open-Meteo](https://open-meteo.com/) while the house is open. Your name and journal are never sent there. If you say no, the sky follows your phone's clock.
 - Your email is used to sign in and to send you codes for signing up or resetting your password.
 - Accounts made before 0.12 with only a username still work, but can't reset a forgotten password. Keep that password safe.
 
